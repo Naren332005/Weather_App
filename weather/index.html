@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500&display=swap" rel="stylesheet">
+    <script src="script.js"> </script>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <div class="container" id="appContainer">
+        <h1>Weather Fun!</h1>
+        <div class="input-container" style="position: relative;">
+            <input type="text" id="locationInput" placeholder="Enter city..." onkeyup="showSuggestions()" />
+            <ul id="suggestionsList" class="suggestions"></ul>
+        </div>
+        <button onclick="getWeatherByInput()">Search Weather</button>
+        <button onclick="getWeatherByCurrentLocation()">Get Weather by Location</button>
+
+        <div class="loader" id="loader"></div>
+
+        <div class="weather-info" id="weatherInfo"></div>
+
+        <div class="history">
+            <h3>Recent Searches</h3>
+            <ul id="historyList"></ul>
+            <button class="clear-history-btn" onclick="clearHistory()">Clear History</button>
+        </div>
+
+        <div class="map-container" id="map"></div>
+    </div>
+
+    
+</body>
+
+</html>
